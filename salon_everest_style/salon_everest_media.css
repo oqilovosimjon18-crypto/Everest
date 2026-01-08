@@ -1,0 +1,199 @@
+@media(max-width:750px) {
+    .header_navbar {
+        display: none;
+    }
+
+    .burger_menu {
+        display: block;
+        display: flex;
+        margin-right: 20px;
+    }
+}
+
+
+@media(max-width:510px) {
+    .home_container_image {
+        width: 300px;
+        height: 140px;
+    }
+
+    .home_container_h1 {
+        font-size: 30px;
+        font-weight: bold;
+        margin-bottom: 40px;
+    }
+
+    .home_container_p {
+        font-size: 14px;
+    }
+
+    .home_container_button {
+        width: 180px;
+        height: 40px;
+        font-size: 12px;
+        padding: 0;
+        align-content: center;
+    }
+
+    .home_container_image_img {
+        width: 300px;
+        height: 200px;
+    }
+
+    .mastera_container {
+        max-width: 100%;
+    }
+}
+
+
+@media(max-width:1020px) {
+    .mastera_df {
+        justify-content: center;
+    }
+}
+
+@media(max-width:570px) {
+    .mastera_df {
+        width: 400px;
+    }
+}
+
+@media(max-width:529px) {
+    .mastera_df {
+        max-width: 529px;
+        width: 100%;
+    }
+
+    .mastera_cart {
+        height: 300px;
+        width: 900px;
+    }
+    .mastera_section {
+        height: 2300px !important;
+    }
+
+}
+
+
+@media (max-width: 1024px) {
+    .reviews-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .star-img-container {
+        height: 350px;
+    }
+}
+
+/* Телефоны (меньше 600px) */
+@media (max-width: 600px) {
+    .reviews-grid {
+        grid-template-columns: 1fr;
+        /* 1 колонка (друг под другом) */
+        gap: 20px;
+    }
+
+    .star-img-container {
+        height: 400px;
+    }
+}
+
+
+@media(max-width:430px) {
+    .mastera_df {
+        width: 200px;
+    }
+
+    .mastera_container {
+        padding: 0;
+        margin: 0;
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .mastera_df {
+        padding: 0;
+        margin: 0;
+        width: 100%;
+        max-width: 2000px;
+        gap: 0px;
+    }
+
+    .mastera_image {
+        width: 100%;
+        max-width: 100%;
+    }
+}
+
+@media(max-width:1470px) {
+    .mastera_section {
+        height: 1700px;
+    }
+}
+
+@media(max-width:1020px) {
+    .mastera_section {
+        height: 2900px;
+    }
+}
+
+@media(max-width:500px) {}
+
+@media (max-width:1130px) {
+    .founder_image {
+        margin: 0;
+    }
+}
+
+@media(max-width:520px) {
+    .founder-info h3 {
+        font-size: 40px;
+    }
+}
+
+@media(max-width:460px) {
+    .founder-block {
+        overflow-x: auto;
+        max-width: 100%;
+        width: 100%;
+    }
+
+    .founder-image img {
+        width: 300px;
+        height: 400px;
+    }
+}
+
+
+@media(max-width:540px) {
+    .main_logo {
+        width: 300px;
+        height: 300px;
+        margin-top: 120px;
+
+    }
+
+    .home_section {
+        height: 600px;
+    }
+
+    .home_container_h1 {
+        margin-top: 260px;
+    }
+
+    .home_container {
+        width: 300px;
+        height: 300px;
+        padding: 0px 0px 10px 0px;
+    }
+}
+
+@media(max-width:690px) {
+.br {
+    display: block;
+}
+.about {
+    margin: 0 auto;
+    width: 360px;
+}
+}
